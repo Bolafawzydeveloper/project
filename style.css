@@ -1,0 +1,13 @@
+p{
+    font-weight:bolder;
+    display: flex;
+    font-size: 100px;
+    background-color: aquamarine;
+    color: blue;
+    width: fit-content;
+    border: 2px solid black;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
